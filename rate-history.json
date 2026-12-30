@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:09:33+0900",
+  "generated_at": "2026-12-31T01:56:49+0900",
   "group_daily": [
     {
       "date": "2026-10-16",
@@ -828,6 +828,17 @@
     },
     {
       "date": "2026-12-30",
+      "sites": 26,
+      "max_first": 90,
+      "avg_first": 90,
+      "min_first": 90,
+      "max_repeat": 88,
+      "avg_repeat": 88,
+      "min_repeat": 88,
+      "rate_up": 1
+    },
+    {
+      "date": "2026-12-31",
       "sites": 26,
       "max_first": 90,
       "avg_first": 90,
